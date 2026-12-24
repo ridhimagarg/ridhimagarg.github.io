@@ -4,15 +4,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ridhima Garg | Senior AI Engineer</title>
-  <meta name="description" content="Ridhima Garg is a Senior AI Engineer in Stuttgart who builds agentic AI, RAG and LLM systems for tax and law, and co-author of the GlyphNet paper on phishing domain detection.">
+  <meta name="description" content="Senior AI Engineer in Stuttgart building RAG and agent systems for tax and law. Experience, published research, projects and CV.">
   <link rel="canonical" href="https://ridhimagarg.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ridhima Garg | Senior AI Engineer">
-  <meta property="og:description" content="Experience, projects, published research and CV.">
+  <meta property="og:description" content="Senior AI Engineer in Stuttgart building RAG and agent systems for tax and law. Experience, published research, projects and CV.">
   <meta property="og:url" content="https://ridhimagarg.github.io/">
   <meta property="og:image" content="https://ridhimagarg.github.io/img/ridhima-garg.jpg">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://ridhimagarg.github.io/#person",
+   "name": "Ridhima Garg",
+   "url": "https://ridhimagarg.github.io/",
+   "image": "https://ridhimagarg.github.io/img/ridhima-garg.jpg",
+   "jobTitle": "Senior AI Engineer",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Flick Gocke Schaumburg"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Stuttgart",
+    "addressCountry": "DE"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Dr. A.P.J. Abdul Kalam Technical University"
+    }
+   ],
+   "knowsAbout": [
+    "Retrieval-augmented generation",
+    "Agentic AI",
+    "Large language models",
+    "LLM evaluation",
+    "Computer vision"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/ridhima-garg/",
+    "https://github.com/ridhimagarg",
+    "https://www.kaggle.com/ridhimagarg"
+   ]
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "GlyphNet: Homoglyph domains dataset and detection using attention-based Convolutional Neural Networks",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Akshat Gupta"
+    },
+    {
+     "@type": "Person",
+     "name": "Laxman Singh Tomar"
+    },
+    {
+     "@id": "https://ridhimagarg.github.io/#person"
+    }
+   ],
+   "datePublished": "2023-06-17",
+   "url": "https://arxiv.org/abs/2306.10392"
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,6 +87,7 @@
     <nav aria-label="Main">
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -31,8 +97,9 @@
   <div class="wrap hero">
     <div>
       <h1>Ridhima Garg</h1>
-      <p class="role">Senior AI Engineer building agentic AI, RAG and LLM systems that go beyond the demo.</p>
-      <p class="now">At Flick Gocke Schaumburg in Stuttgart, Germany, where I build AI for tax and law, a field where a wrong answer is expensive.</p>
+      <p class="role">Senior AI Engineer</p>
+      <p class="claim">I build RAG and agent systems for tax and law, where answers must be traceable.</p>
+      <p class="now">Currently at Flick Gocke Schaumburg in Stuttgart, Germany.</p>
       <div class="actions">
         <!-- CV source: cv/cv.html. Export it to Ridhima_Resume.pdf after editing. -->
         <a class="cv" href="Ridhima_Resume.pdf">Download CV</a>
@@ -44,24 +111,34 @@
     <div><img src="img/ridhima-garg.jpg" width="640" height="640" alt="Ridhima Garg"></div>
   </div>
 
+  <section class="wrap" aria-label="Key results">
+    <ul class="results">
+      <li><strong>1,000 users</strong> FGS Copilot, legal chat and search over 100,000 documents</li>
+      <li><strong>About 65% cheaper</strong> FGS E-Invoice Flow, cost per run, with no meaningful accuracy loss</li>
+      <li><strong>0.93 AUC</strong> GlyphNet, published research on detecting look-alike domains</li>
+    </ul>
+  </section>
+
   <div class="wrap">
     <section class="block" id="experience">
       <h2>Experience</h2>
-      <div class="row">
+      <div class="row lead">
         <p class="when">Jul 2024 to present</p>
         <div><h3>Senior AI Engineer</h3><p class="where">Flick Gocke Schaumburg, Stuttgart</p>
+          <div class="products"><div>
           <h4>FGS Copilot, an AI assistant for legal professionals</h4>
           <ul>
             <li>Built the FastAPI backend for legal chat and search, using agentic RAG over 100,000 documents for 1,000 users across the firm.</li>
             <li>Improved retrieval on complex legal texts with hybrid search, and benchmarked LLMs and retrieval strategies, including GraphRAG, against a golden dataset.</li>
             <li>Led the move of core AI functions from a vendor platform to an in-house Azure stack.</li>
           </ul>
+          </div><div>
           <h4>FGS E-Invoice Flow, automated VAT checks for e-invoices</h4>
           <ul>
             <li>Owned the AI module from defining requirements with tax advisors to deployment on Azure. It cut invoice checks from minutes to seconds.</li>
             <li>Combined LLM classification of more than 50 VAT transaction types with a deterministic rule engine.</li>
             <li>Reduced runtime by about 50% and cost per run by about 65%, with no meaningful accuracy loss on a benchmark of about 300 invoices.</li>
-          </ul></div>
+          </ul></div></div></div>
       </div>
       <div class="row">
         <p class="when">Dec 2023 to Mar 2024</p>
@@ -73,11 +150,8 @@
       </div>
       <div class="row">
         <p class="when">Apr to Nov 2023</p>
-        <div><h3>Master's thesis: defending neural networks against model theft</h3><p class="where">ITK Engineering, Stuttgart</p>
-          <ul>
-            <li>Proposed a method to detect model extraction attacks on convolutional neural networks.</li>
-            <li>Proved ownership of an extracted model with 95% confidence in fewer than 200 queries.</li>
-          </ul></div>
+        <div><h3>Master's thesis student</h3><p class="where">ITK Engineering, Stuttgart</p>
+          <p>Researched defences against model theft. <a href="#thesis">See the thesis results</a></p></div>
       </div>
       <div class="row">
         <p class="when">Apr 2022 to Apr 2023</p>
@@ -88,42 +162,14 @@
             <li>Deployed and monitored models on Azure ML with Kubernetes.</li>
           </ul></div>
       </div>
-      <div class="row">
-        <p class="when">May to Oct 2021</p>
-        <div><h3>Machine Learning Engineer</h3><p class="where">Quantiphi, Bangalore</p>
-          <ul>
-            <li>Automated insurance claims processing with a ResNet document classifier, OpenCV and optical character recognition.</li>
-          </ul></div>
-      </div>
-      <div class="row">
-        <p class="when">Apr 2019 to Apr 2021</p>
-        <div><h3>Data Scientist</h3><p class="where">Spectral Tech AI, Gurugram</p>
-          <ul>
-            <li>Fine-tuned BERT for question answering to extract business data, and deployed it as a REST API on AWS.</li>
-            <li>Classified skin cancer images with a convolutional network, scoring an F1 of 0.85.</li>
-          </ul></div>
-      </div>
-      <div class="row">
-        <p class="when">Mar 2018 to Mar 2021</p>
-        <div><h3>Machine Learning Engineer, open source</h3><p class="where">Robofied, Gurugram</p>
-          <ul>
-            <li>Co-created the Voicenet speech library and wrote machine learning content.</li>
-          </ul></div>
-      </div>
-      <div class="row">
-        <p class="when">Jul to Dec 2018</p>
-        <div><h3>Data Science Intern</h3><p class="where">Anblicks, Hyderabad</p>
-          <ul>
-            <li>Forecast retail quantity and price, and predicted customer churn on 1 million records.</li>
-          </ul></div>
-      </div>
-      <div class="row">
-        <p class="when">Jun to Aug 2017</p>
-        <div><h3>Software Development Intern</h3><p class="where">MSME Technology Development Centre, Agra</p>
-          <ul>
-            <li>Automated certificate generation from CSV files, with QR codes for verification.</li>
-          </ul></div>
-      </div>
+      <h3 class="earlier">Earlier roles</h3>
+      <ul class="brief">
+        <li><span class="when">May to Oct 2021</span><span><b>Machine Learning Engineer, Quantiphi.</b> Automated insurance claims processing with document AI.</span></li>
+        <li><span class="when">Apr 2019 to Apr 2021</span><span><b>Data Scientist, Spectral Tech AI.</b> Fine-tuned BERT for question answering and deployed it on AWS.</span></li>
+        <li><span class="when">Mar 2018 to Mar 2021</span><span><b>Machine Learning Engineer, Robofied.</b> Co-created the open-source Voicenet speech library.</span></li>
+        <li><span class="when">Jul to Dec 2018</span><span><b>Data Science Intern, Anblicks.</b> Forecast retail sales and predicted churn on 1 million records.</span></li>
+        <li><span class="when">Jun to Aug 2017</span><span><b>Software Development Intern, MSME Technology Development Centre.</b> Automated certificate generation.</span></li>
+      </ul>
     </section>
 
     <section class="block" id="projects">
@@ -155,19 +201,30 @@
 
   </div>
 
-  <section class="paper" id="research" aria-labelledby="research-title">
+  <section class="paper" id="research">
     <div class="wrap">
-      <div>
-        <h2 id="research-title">Published research: catching fake domains by sight</h2>
-        <p>GlyphNet detects phishing domains built from look-alike characters. It turns each domain name into an image and classifies it with an attention-based convolutional network, reaching 0.93 AUC on a dataset of 4 million images.</p>
-        <p class="cite">Akshat Gupta, Laxman Singh Tomar and Ridhima Garg. AAAI AICS workshop, 2023.</p>
-        <p class="links"><a href="https://arxiv.org/abs/2306.10392">Read the paper</a> <a href="https://github.com/Akshat4112/Homoglyph_Phishing_Detection">View the code</a></p>
-      </div>
-      <figure class="glyphs">
+      <h2>Research</h2>
+      <div class="study">
+        <div>
+          <h3>Catching fake domains by sight</h3>
+          <p>GlyphNet detects phishing domains built from look-alike characters. It turns each domain name into an image and classifies it with an attention-based convolutional network, reaching 0.93 AUC on a dataset of 4 million images.</p>
+          <p class="cite">Akshat Gupta, Laxman Singh Tomar and Ridhima Garg. "GlyphNet: Homoglyph domains dataset and detection using attention-based Convolutional Neural Networks." AAAI AICS workshop, 2023.</p>
+          <p class="links"><a href="https://arxiv.org/abs/2306.10392">Read the paper</a> <a href="https://github.com/Akshat4112/Homoglyph_Phishing_Detection">View the code</a> <a href="https://huggingface.co/datasets/Akshat4112/Glyphnet">Get the public dataset (2.6 million images)</a></p>
+        </div>
+        <figure class="glyphs">
         <div class="real"><span class="domain">ex<b>a</b>mple.com</span><span class="code">Latin a, U+0061</span></div>
         <div class="fake"><span class="domain">ex<b>а</b>mple.com</span><span class="code">Cyrillic а, U+0430</span></div>
         <figcaption>These are two different domains. Only the coloured letter differs.</figcaption>
       </figure>
+      </div>
+      <div class="study" id="thesis">
+        <div>
+          <h3>Proving that a neural network was stolen</h3>
+          <p>A model extraction attack copies a neural network by querying it. My thesis proposed a way to detect this by fine-tuning an existing model, so that its owner can later prove a copy came from it.</p>
+          <p class="cite">Master's thesis on defence techniques for model extraction attacks on convolutional neural networks. FAU Erlangen-Nürnberg with ITK Engineering, 2023. Grade 1.0, the best possible.</p>
+        </div>
+        <p class="finding"><strong>95% confidence</strong> in the ownership claim, using fewer than 200 queries to the extracted model.</p>
+      </div>
     </div>
   </section>
 
