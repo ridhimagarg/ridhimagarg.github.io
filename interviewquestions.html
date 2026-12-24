@@ -1,147 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title style="font-size: 18px;">Ridhima Garg</title>
-    <link rel="icon" href="img/fav1.png" type="image/x-icon">
-    <!----link href="https://fonts.googleapis.com/css?family=PT+Sans&display=swap" rel="stylesheet"-->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
-        integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous">
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous">
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital@1&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/v4-shims.css">
-    <link type="text/css" href="./vendor/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
-    <link type="text/css" href="./css/neumorphism.css" rel="stylesheet">
-    <link href="//cdn-images.mailchimp.com/embedcode/classic-10_7.css" rel="stylesheet" type="text/css">
-<style type="text/css">
-	#mc_embed_signup{background:#fff; clear:left; font:14px Helvetica,Arial,sans-serif; }
-	/* Add your own Mailchimp form style overrides in your site stylesheet or in this style block.
-	   We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
-</style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seven machine learning interview questions | Ridhima Garg</title>
+  <meta name="description" content="Short answers to seven machine learning interview questions on cost functions, decision trees, random forests and AdaBoost.">
+  <link rel="canonical" href="https://ridhimagarg.github.io/interviewquestions.html">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
-<body style="font-family: 'Open Sans', sans-serif; font-size: 16px; color: black;">
-
-    <nav class="navbar navbar-expand-lg navbar-transparent navbar-light mb-4" style="background-color: #fafafa;">
-        <div class="container position-relative">
-            <a class="navbar-brand mr-lg-5" href="../../index.html">
-                <!-- <img class="navbar-brand-dark" src="../../assets/img/brand/light.svg" alt="pixel logo">
-            <img class="navbar-brand-light" src="../../assets/img/brand/dark.svg" alt="pixel logo"> -->
-                <h2>Ridhima Garg</h2>
-            </a>
-            <div class="navbar-collapse collapse" id="navbar-default-primary">
-                <div class="navbar-collapse-header">
-                    <div class="row">
-                        <div class="col-6 collapse-brand">
-                            <a class="navbar-brand mr-lg-5" href="index.html">
-                                <img class="navbar-brand-dark" src="../../assets/img/brand/light.svg" alt="pixel logo">
-                                <img class="navbar-brand-light" src="../../assets/img/brand/dark.svg" alt="pixel logo">
-                            </a>
-                        </div>
-                        <div class="col-6 collapse-close">
-                            <i class="fas fa-times" data-toggle="collapse" role="button"
-                                data-target="#navbar-default-primary" aria-controls="navbar-default-primary"
-                                aria-expanded="false" aria-label="Toggle navigation"></i>
-                        </div>
-                    </div>
-                </div>
-                <ul class="navbar-nav ml-auto text-black font-weight-bold">
-
-                    <li class="nav-item">
-                        <a href="index.html" class="nav-link">
-                            <h4>About</h4>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="projects.html" class="nav-link">
-                            <h4>Projects</h4>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="moocs.html" class="nav-link">
-                            <h4>MOOCS</h4>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="blogs.html" class="nav-link">
-                            <h4>Blogs</h4>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-        </div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="index.html">Ridhima Garg</a>
+    <nav aria-label="Main">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#contact">Contact</a>
     </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article>
+  <h1>Seven machine learning interview questions</h1>
 
-      <section class="section section-lg p-2">
-        <div class="container">
-            <div class="row align-items-center justify-content-center">
-                <div class="col-md-12 col-lg-12 mb-5">
-                    <!-- Contact Card -->
-                    <div class="card bg-primary shadow-soft border-light p-2 p-md-3 p-lg-2">
-                        <div class="card-header">
-                            <div class="row justify-content-center">
-                                <div class="col-12">
-                                    <img src="img/interviewquestions.png" class="card-img-top rounded-top" alt="Voicenet"
-                        height="320" width="400">
-                                </div>
-                                <div class="col-12 col-md-8 text-center mb-5 p-4">
-                                    <h1 class="h1 mb-4">Interview Questions and Answers of Machine Learning</h1>
-                                    <p class="lead">Have a new project in mind? Need help with an ongoing one? Drop us a line about your project needs, we answer same day.</p>
-                                </div>
-                                
-                            </div>
-                            <!--Question1-->
-                            <p class="lead"><b>Q1. Why cost function used for linear regression cannot be used for logistic regression?</b></p>
-                            <p class="lead">Mean Squared Error(Cost function) which is used for linear regression will be a very ziggly plot(non-convex function) for sigmoid function(for cost function) used in logistic regression. It will not be able to converge and stuck in local minimas. </p>
-                            <p class="text-center"><img src="img/blogs/costfunctionlr1.png"/></p>
-                            <!--Question2-->
-                            <p class="lead"><b>Q2. Why cost function of logistic regression has log term?</b></p>
-                            <p class="lead">Simple sigmoid function will be a non-convex function so while taking derivative it will be a ziggly plot. Hence, higher chances of stucking into local minima before reaching global minimum.</p>
-                            <p class="text-center"><img src="img/blogs/q2costfunction.png"></p>
-                            <!--Question3-->
-                            <p class="lead"><b>Q3. What is gini index and how is it used in decision trees?</b></p>
-                            <p class="lead">In layman terms, Gini index is a statistical dispersion which measures the inequality or uncertainity in a block. In terms of decision tree, It will check the purity/homogenity of a node which helps in splitting on that node.
-                                <b>Higher the gini index, higher the homogenity. Below diagram shows how to calculate gini index</b>
-                            </p>
-                            <p class="text-center"><img src="img/blogs/q3giniindexformula.png"><br><br> Here p: success and q:failure</p>
-                            <p class="text-center"><img src="img/blogs/q3calculategini.png"><br>
-                                <a href="https://www.analyticsvidhya.com/blog/2016/04/tree-based-algorithms-complete-tutorial-scratch-in-python/">References -> Analytics Vidhya</a>
-                            </p>
-                            <!--Question4-->
-                            <p class="lead"><b>Q4. What is Information Gain and Entropy?</b></p>
-                            <p class="lead">Entropy is a measure of the uncertainity associated with a set of probabilities. Information gain and entropy is inversely related. If higher entropy then low information gain is required i.e, node is pure.</p>
-                            <!--Question5-->
-                            <p class="lead"><b>Q5. How to choose no. of trees in Random Forest?</b></p>
-                            <p class="lead">Generally, higher the no. of trees is good but a practice is to limit till 200 or 300(depends on # datapoints as well). As you will increase the no. of trees, it will take more time and there is a chance of incease in biasness because for no. of samples(randomly selected) for a tree is the possibility of repition.</p>
-                            <!--Question6-->
-                            <p class="lead"><b>Q6. How to choose weights for trees in random forest?</b></p>
-                            <p class="lead">In random forest, each tree is equally weighted as they are trained on p random features.This ensures that each tree is grown such that -:</p>
-                            <p>1. Reduce Variance - Does not overfit the training data</p>
-                            <p>2. Reduce biasness- Generalise better to new data</p>
-                            <!--Question7-->
-                            <p class="lead"><b>Q7. Why exponential function(e) is used in recomputing the weights of data points in Adaboost algorithm?</b></p>
-                            <p class="lead">It decreases the weights if data point is correctly classified and vice-versa.</p>
-                            <p class="lead">Explanation with formula. Suppose <b>a<sub>i</sub></b> are weights for data points</p>
-                            <p class="text-center"><img src="img/blogs/q7adaboostweightsupdateformula.png"></p>
-                        </div>
+  <h2>1. Why not use the linear regression cost function for logistic regression?</h2>
+  <p>Linear regression uses mean squared error. Once predictions pass through a sigmoid, that cost is no longer convex in the weights. Gradient descent can then stall in flat regions or settle in a poor local minimum.</p>
 
-                    
-                    <!-- End of Contact Card -->
-                </div>
-            </div>
-        </div>
-    </section>
+  <h2>2. Why does the logistic regression cost function use a log?</h2>
+  <p>Log loss comes from maximising the likelihood of the labels. It is convex in the weights, so any minimum gradient descent finds is a global one. It also penalises confident wrong predictions heavily.</p>
+  <p class="math">J = −[ y log(p) + (1 − y) log(1 − p) ]</p>
+
+  <h2>3. What is the Gini index, and how do decision trees use it?</h2>
+  <p>Gini impurity measures how mixed the classes in a node are. A pure node scores 0, and an evenly split two-class node scores 0.5. The tree picks the split with the lowest weighted impurity across the child nodes.</p>
+  <p class="math">Gini = 1 − (p² + q²)</p>
+  <p>Here p and q are the shares of the two classes. Some tutorials use p² + q² instead, where a higher score means a purer node.</p>
+
+  <h2>4. What are entropy and information gain?</h2>
+  <p>Entropy measures the uncertainty in a node. It is 0 when the node is pure and highest when the classes are evenly mixed. Information gain is how much a split reduces entropy, so the tree prefers the split with the highest gain.</p>
+
+  <h2>5. How many trees should a random forest have?</h2>
+  <p>Adding trees makes predictions more stable and does not generally cause overfitting, but each one costs time and memory. A few hundred is a common starting point. Stop adding trees when the validation or out-of-bag error levels off.</p>
+
+  <h2>6. How are trees weighted in a random forest?</h2>
+  <p>Equally. Each tree trains on a bootstrap sample and considers a random subset of features at each split, so the trees make different errors. Averaging them, or taking a majority vote, mainly reduces variance. It does little to reduce bias.</p>
+
+  <h2>7. Why does AdaBoost use an exponential to update weights?</h2>
+  <p>AdaBoost minimises exponential loss. The update lowers the weight of correctly classified points and raises the weight of misclassified ones, so the next learner focuses on the hard cases.</p>
+  <p class="math">αᵢ ← αᵢ e<sup>−w</sup> if correct, &nbsp; αᵢ e<sup>w</sup> if wrong</p>
+  <p>Here αᵢ is the weight of point i and w is the weight of the current learner. The weights are then normalised to sum to 1.</p>
+
+  <p style="margin-top:3rem"><a href="index.html">Back to the main page</a></p>
+</article>
+</main>
+</body>
+</html>

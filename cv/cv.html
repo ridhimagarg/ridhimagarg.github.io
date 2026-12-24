@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Ridhima Garg - CV</title>
+<style>
+/* Source of ../Ridhima_Resume.pdf. Edit, then print to PDF (A4, no headers or footers). */
+@page { size: A4; margin: 15mm 17mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 10.6pt/1.46 Arial, Helvetica, sans-serif; color: #152038; }
+a { color: #1f3fd0; text-decoration: none; }
+h1 { font-size: 23pt; line-height: 1.1; letter-spacing: -.02em; }
+.role { font-size: 12pt; margin-top: 1.5mm; }
+.contact { font-size: 9.6pt; margin-top: 2mm; color: #4c5870; }
+.contact span { margin-right: 3.6mm; white-space: nowrap; }
+.sum { margin-top: 4mm; }
+h2 { font-size: 13.5pt; color: #1f3fd0; border-bottom: .3mm solid #c3cce0; padding-bottom: 1mm; margin: 6.5mm 0 3mm; break-after: avoid; }
+.job { margin-bottom: 4.4mm; break-inside: avoid; }
+.head { display: flex; justify-content: space-between; gap: 6mm; break-after: avoid; }
+h3 { font-size: 11.2pt; }
+.head span { color: #4c5870; white-space: nowrap; }
+h4 { font-size: 10.6pt; margin-top: 1.6mm; break-after: avoid; }
+ul { padding-left: 4.2mm; margin-top: .8mm; }
+li { margin-top: .6mm; }
+.sk { display: grid; grid-template-columns: 40mm 1fr; row-gap: 1mm; }
+.sk b { font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Ridhima Garg</h1>
+<p class="role">Senior AI Engineer: agentic AI, RAG and LLM systems</p>
+<p class="contact"><span>Stuttgart, Germany</span><span><a href="mailto:garg.ridhima72@gmail.com">garg.ridhima72@gmail.com</a></span><span><a href="https://www.linkedin.com/in/ridhima-garg/">linkedin.com/in/ridhima-garg</a></span><span><a href="https://github.com/ridhimagarg">github.com/ridhimagarg</a></span><span><a href="https://ridhimagarg.github.io/">ridhimagarg.github.io</a></span></p>
+<p class="sum">I build LLM systems that go beyond the demo: agentic workflows, RAG and the backends that make them reliable enough for real users. My focus is retrieval that finds the right source, answers that can be traced, and evaluation that shows when something breaks. My background also covers computer vision, document AI, model fine-tuning and cloud deployment.</p>
+
+<h2>Skills</h2>
+<div class="sk">
+  <b>LLM systems</b><span>Agentic RAG, hybrid retrieval, GraphRAG, evaluation, Langfuse, structured outputs, PEFT, Agno, Azure OpenAI</span>
+  <b>Backend and cloud</b><span>Python, FastAPI, Flask, Docker, Kubernetes, Azure, AWS, CI/CD</span>
+  <b>Machine learning</b><span>Computer vision, document AI, NLP, time series forecasting, TensorFlow, Keras, OpenCV</span>
+  <b>Languages</b><span>English (fluent), German (B1), Hindi</span>
+</div>
+
+<h2>Experience</h2>
+<div class="job">
+  <div class="head"><h3>Senior AI Engineer, Flick Gocke Schaumburg, Stuttgart</h3><span>Jul 2024 to present</span></div>
+  <h4>FGS Copilot, an AI assistant for legal professionals</h4>
+  <ul>
+    <li>Built the FastAPI backend for legal chat and search, using agentic RAG over 100,000 documents for 1,000 users across the firm.</li>
+    <li>Improved retrieval on complex legal texts with hybrid search.</li>
+    <li>Benchmarked LLMs and retrieval strategies, including GraphRAG, against a golden dataset, with Langfuse for tracing and evaluation.</li>
+    <li>Led the move of core AI functions from a vendor platform to an in-house Azure stack, working with DevOps on containerized deployment.</li>
+  </ul>
+  <h4>FGS E-Invoice Flow, automated VAT checks for e-invoices</h4>
+  <ul>
+    <li>Owned the AI module end to end, from defining requirements with tax advisors to deploying on Azure with the DevOps team.</li>
+    <li>Built an LLM classification pipeline for more than 50 VAT transaction types, combined with a deterministic rule engine for VAT and tax-risk checks.</li>
+    <li>Cut invoice checks from minutes to seconds.</li>
+    <li>Reduced runtime by about 50% and cost per run by about 65%, with no meaningful accuracy loss on a benchmark of about 300 invoices, using parallelization, prompt compression, prompt caching, rule-based routing and selective ensembling.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Large Language Models Engineer, IAV, Berlin</h3><span>Dec 2023 to Mar 2024</span></div>
+  <ul>
+    <li>Fine-tuned large language models with PEFT to improve accuracy and response speed.</li>
+    <li>Worked on automatic prompt engineering, zero-shot and few-shot learning, and retrieval-augmented generation.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Master's Thesis, ITK Engineering, Stuttgart</h3><span>Apr 2023 to Nov 2023</span></div>
+  <ul>
+    <li>Topic: defense techniques for model extraction attacks on convolutional neural networks.</li>
+    <li>Proposed a method to detect extraction attacks by fine-tuning an existing model, and proved ownership of the extracted model with 95% confidence in fewer than 200 queries.</li>
+    <li>Applied pruning, fine-pruning and quantization.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Machine Learning and Software Developer, ZEISS Microscopy, Munich</h3><span>Apr 2022 to Apr 2023</span></div>
+  <ul>
+    <li>Added compression and custom metadata to pylibCZIrw, a Python library for microscopy images, including work on its C/C++ bindings.</li>
+    <li>Contributed to RCNN-based instance segmentation, making predictions 5% faster.</li>
+    <li>Deployed and monitored models on Azure ML with Kubernetes, and wrote unit and integration tests for CI/CD pipelines.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Machine Learning Engineer, Quantiphi, Bangalore</h3><span>May 2021 to Oct 2021</span></div>
+  <ul>
+    <li>Automated insurance claims processing with a ResNet document classifier, checkbox detection in OpenCV, and optical character recognition with AWS Textract.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Data Scientist, Spectral Tech AI, Gurugram</h3><span>Apr 2019 to Apr 2021</span></div>
+  <ul>
+    <li>Fine-tuned BERT for question answering to extract business data, and deployed it as a REST API with Flask on AWS EC2.</li>
+    <li>Classified skin cancer images with a convolutional network, scoring an F1 of 0.85.</li>
+    <li>Built a model to predict whether patients would miss appointments, and machine learning pipelines on AWS.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Machine Learning Engineer (open source), Robofied, Gurugram</h3><span>Mar 2018 to Mar 2021</span></div>
+  <ul><li>Co-created Voicenet, a Python speech library that includes gender detection from voice, and wrote machine learning content.</li></ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Data Science Intern, Anblicks, Hyderabad</h3><span>Jul 2018 to Dec 2018</span></div>
+  <ul><li>Forecast retail quantity and price with classical and deep learning methods, and predicted customer churn on 1 million data points.</li></ul>
+</div>
+<div class="job">
+  <div class="head"><h3>Software Development Intern, MSME Technology Development Centre, Agra</h3><span>Jun 2017 to Aug 2017</span></div>
+  <ul><li>Automated certificate generation from CSV files, with QR codes for verification.</li></ul>
+</div>
+
+<h2>Education</h2>
+<div class="job"><div class="head"><h3>MSc Data Science, FAU Erlangen-Nürnberg</h3><span>Oct 2021 to Mar 2024</span></div><p>Overall grade 1.6, thesis 1.0 (German scale, 1.0 is best)</p></div>
+<div class="job"><div class="head"><h3>BTech Computer Science, Dr. A.P.J. Abdul Kalam Technical University</h3><span>2014 to 2018</span></div></div>
+
+<h2>Publication and talks</h2>
+<ul>
+  <li><a href="https://arxiv.org/abs/2306.10392">GlyphNet: Homoglyph domains dataset and detection using attention-based Convolutional Neural Networks</a>. A. Gupta, L. S. Tomar, R. Garg. AAAI AICS workshop, 2023.</li>
+  <li>"Easy to Prompt, Hard to Trust", Taxand APAC Taxandays, 2026, with Holger Maier.</li>
+  <li>"LLMs in the Legal Industry", Liquid Legal Institute roundtable, September 2024, with Max Dietrich.</li>
+</ul>
+
+</body>
+</html>
